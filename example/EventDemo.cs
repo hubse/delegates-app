@@ -73,7 +73,7 @@ namespace EventDemo
         // 6. Event handler method
         static void OnThresholdReached(object sender, ThresholdEventArgs e)
         {
-            Console.WriteLine($"\n🔥 EVENT TRIGGERED!");
+            Console.WriteLine($"\nEVENT TRIGGERED!");
             Console.WriteLine($"Threshold reached at value: {e.CurrentValue}");
             Console.WriteLine($"Time: {e.TimeReached}\n");
         }
